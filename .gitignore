@@ -1,0 +1,36 @@
+# Unity / MonoDevelop intermediate files
+dev/Library/
+dev/Temp/
+dev/obj/
+dev/Build/
+*.userprefs
+*.user
+*.pidb
+*.log
+*.tmp
+*.bak
+
+# IDE / OS metadata
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Large files moved to GitHub Releases (>100 MB each)
+dev/Assets/Walk 3D 360.mov
+dev/Assets/[Samsung] 360 video demo_ovof6g.mp4.ogg
+material/Walk.3D.360.Panocam3d.7z Folder/Walk 3D 360.mov
+material/Walk.3D.360.Panocam3d.7z Folder/Walk 3D 360.mp4
+material/Walk.3D.360.Panocam3d.7z Folder/Walk 3D 360_9800kbps.mov
+material/Walk.3D.360.Panocam3d.7z
+material/[Samsung] 360 video demo.mp4
+material/[Samsung] 360 video demo_ovof6g.mp4
+material/[Samsung] 360 video demo_ovof6g.mp4.ogg
+exports/unity5_new2_Data/sharedassets0.assets
+exports/unity5_new_Data/sharedassets0.assets
+
+# Reference copies of other projects (never published)
+Copia de */
+Backup_old/
